@@ -1,0 +1,6 @@
+# Local files
+/local/
+
+# Editor temporary files
+*.swp
+*~
